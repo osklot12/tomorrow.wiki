@@ -1,4 +1,4 @@
-# Tasks
+# General information about Tasks
 ## What is a task?
 A Task is the core unit of Tomorrow: it is simply put a task or a assignment that needs to be done. Instead of having to write down a list of things that needs to be done everyday, Tomorrow helps you organize it better with Tasks. A task consists of a _status_, _header_, _content_ and _creator_:
 ```
