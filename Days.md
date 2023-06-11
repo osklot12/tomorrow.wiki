@@ -1,4 +1,4 @@
-# Days
+# General information about Days
 ## What is a Day?
 
 ## Dead and alive days
