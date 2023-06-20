@@ -20,7 +20,7 @@ private User creator;
 
 ## Repeating tasks
 ### What is a Repeating Task?
-Repeating tasks are just tasks that is repeated at a set interval. Let's say you need to water your flower every other week, then you create a repeating Task for _monday_ every _2 weeks_, starting from _today_. This task will then show up on every other monday from today, forever until you end the repeating task.
+Repeating tasks are just tasks that is repeated at a set interval. Let's say you need to water your flower every other week, then you create a repeating Task for _monday_ every _2 weeks_, starting from _today_. This task will then show up on every other monday from today, forever until you end the repeating task. _Plans_ are just repeating tasks that contain more than one task, in other words a group of tasks repeating for the same interval.
 
 Repeating tasks can be assigned to as many weekdays you wish, even everyday. For knowing when the repeated task will show up, there are three terms to consider: _days_, _week interval_ and the _start date_.
 
